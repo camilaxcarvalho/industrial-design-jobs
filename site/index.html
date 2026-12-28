@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Industrial Design Job Finder</title>
+<meta name="claude:search" content="A job board for people moving into industrial design. Lists tagged job posts with filters for role type, level, work mode, industry and requirements, plus degree programs. Black and white ruled list with a line showing the level of each job. Also called a job aggregator or job tracker.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff;--ink:#000;--soft:#595959;--line:#ccc;--fill:#f1f1f1;--accent:#CC480F;--fit:#456067;--fitbg:#e4eef0;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--ink:#fff;--soft:#b2b2b2;--line:#4d4d4d;--fill:#1a1a1a;--accent:#FFB340;--fit:#8FC3CE;--fitbg:#16272b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--ink:#fff;--soft:#b2b2b2;--line:#4d4d4d;--fill:#1a1a1a;--accent:#FFB340;--fit:#8FC3CE;--fitbg:#16272b;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 "Dovre Social Light",Arial,sans-serif}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{padding:40px 0 24px}
+h1{font-size:34px;line-height:1.15;font-weight:400;margin:0 0 8px;text-wrap:balance}
+h2,h3{font-weight:400;font-size:16px;margin:0}
+.soft{color:var(--soft)}
+#status{margin:0}
+#status.warn{color:var(--accent)}
+nav{display:flex;gap:24px;border-bottom:1px solid var(--ink);flex-wrap:wrap}
+nav button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 0;cursor:pointer;color:var(--soft)}
+nav button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.cols{display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px;padding:24px 0 64px}
+.search{width:100%;padding:10px 0;border:0;border-bottom:1px solid var(--ink);background:none;border-radius:0}
+fieldset{border:0;padding:0;margin:20px 0 0;min-width:0}
+legend{padding:0 0 4px}
+fieldset label{display:flex;gap:8px;align-items:baseline;padding:3px 0;color:var(--soft);cursor:pointer;font-size:14px}
+fieldset label:has(:checked){color:var(--ink)}
+fieldset input{accent-color:var(--ink);margin:0;translate:0 1px}
+fieldset .n{margin-left:auto;font-variant-numeric:tabular-nums}
+.bar{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;padding-bottom:12px}
+select{background:var(--bg);border:1px solid var(--line);padding:6px 8px;border-radius:0}
+.link{background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.link:hover{color:var(--accent)}
+ul.list{list-style:none;margin:0;padding:0}
+.job{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:4px 32px}
+.job h3 a{font-size:20px;line-height:1.25;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--line)}
+.job h3 a:hover{text-decoration-color:var(--accent)}
+.new{color:var(--accent);font-size:14px;margin-left:8px;white-space:nowrap}
+.meta{margin:4px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none;font-size:14px}
+.tags li{padding:2px 8px;border:1px solid var(--line)}
+.tags .t{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tags .f{background:var(--fitbg);color:var(--fit);border-color:var(--fitbg)}
+.tags .r{border-style:dashed;border-color:var(--soft)}
+.acts{display:flex;gap:16px;margin-top:10px;font-size:14px}
+.lvl{font-size:14px;text-align:right}
+.lvl svg{display:block;width:100%;height:14px;margin-top:4px;overflow:visible}
+.empty{border-top:1px solid var(--line);padding:32px 0;max-width:60ch}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;padding:0 0 16px}
+.key i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:1px solid var(--line)}
+.key .kt{background:var(--ink)}.key .kf{background:var(--fitbg);border-color:var(--fit)}.key .kr{border:1px dashed var(--soft)}
+.paths{padding:24px 0 64px;max-width:760px}
+.paths li{border-top:1px solid var(--line);padding:20px 0}
+.paths p{margin:6px 0 0;max-width:68ch}
+#more{display:none}
+footer{border-top:1px solid var(--line);padding:16px 0 40px;font-size:14px}
+[hidden]{display:none!important}
+@media (max-width:800px){nav{flex-wrap:nowrap;gap:18px;overflow-x:auto;overflow-y:hidden}nav button{white-space:nowrap;flex:none}.wrap{padding:0 16px}header{padding-top:24px}h1{font-size:28px}.cols{grid-template-columns:minmax(0,1fr);gap:16px}
+#more{display:inline-block;margin-top:8px}#filters:not(.open){display:none}
+.job{grid-template-columns:minmax(0,1fr)}.lvl{text-align:left;max-width:180px;grid-row:2}fieldset label,.acts button{padding-top:8px;padding-bottom:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Industrial Design Job Finder</h1>
+  <p id="status" class="soft" role="status">Loading jobs…</p>
+</header>
+<nav aria-label="Views">
+  <button data-view="jobs">Jobs</button><button data-view="saved">Saved</button><button data-view="applied">Applied</button><button data-view="hidden">Hidden</button><button data-view="paths">Programs</button>
+</nav>
+<main>
+<div class="cols" id="jobsview">
+  <aside>
+    <input class="search" id="q" type="search" placeholder="Search title or company" aria-label="Search title or company">
+    <button class="link" id="more" aria-expanded="false" aria-controls="filters">Show filters</button>
+    <div id="filters"></div>
+  </aside>
+  <section>
+    <div class="bar"><span id="count" aria-live="polite"></span>
+      <span><button class="link" id="clear" hidden>Clear filters</button> <label>Sort by <select id="sort"><option value="fit">Best fit</option><option value="new">Newest</option></select></label></span></div>
+    <div class="key soft"><span><i class="kt"></i>Role type</span><span><i class="kf"></i>Uses your background</span><span><i class="kr"></i>What the post asks for</span><span><i></i>Place, industry, pay</span></div>
+    <ul class="list" id="list"></ul>
+    <div class="empty" id="empty" hidden></div>
+  </section>
+</div>
+<div class="paths" id="pathsview" hidden>
+  <p class="soft">Graduate programs that take people from other fields. Check each site for current deadlines, cost and portfolio rules.</p>
+  <ul class="list">
+    <li><h3><a href="https://www.pratt.edu/programs/mid-industrial-design/">Pratt Institute, Master of Industrial Design</a></h3><p class="soft">Brooklyn. 60 credits. Welcomes students with no professional training in industrial design. Asks for a portfolio.</p></li>
+    <li><h3><a href="https://productsofdesign.sva.edu/apply">School of Visual Arts, MFA Products of Design</a></h3><p class="soft">Manhattan. Two years. No design background needed to apply. Asks for a portfolio.</p></li>
+    <li><h3><a href="https://www.risd.edu/academics/industrial-design/graduate/">RISD, Master of Industrial Design</a></h3><p class="soft">Providence, Rhode Island, so it means relocating. Frames design around social, cultural and environmental concerns.</p></li>
+  </ul>
+</div>
+</main>
+<footer class="soft">Fit changes the order only. No job is removed for being too junior, too senior or missing a requirement. Tags are read automatically from each post, so check the original before applying. <span id="az" hidden>Some listings: <a href="https://www.adzuna.com/">Jobs by Adzuna</a>.</span></footer>
+</div>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const mem={get(k,d){try{return JSON.parse(localStorage.getItem("idjobs-"+k))??d}catch{return d}},set(k,v){try{localStorage.setItem("idjobs-"+k,JSON.stringify(v))}catch{}}};
+const LEVELS=["Internship","Apprenticeship","Junior","Mid","Senior","Lead","Director"];
+const GROUPS=[["track","Role type",["Core industrial design","Adjacent","Way in"]],["level","Level",[...LEVELS,"Level not stated"]],["place","Where",["NYC area","US remote"]],["mode","Work mode",["In person","Hybrid","Remote","Work mode not stated"]],["background","Uses your background"],["requirements","What it asks for"],["industry","Industry"]];
+const HELP={"Core industrial design":"Core industrial design","Adjacent":"Adjacent (research, strategy, human factors)","Way in":"Way in (roles that can lead to ID)"};
+let data={jobs:[]},view="jobs",picked={},marks=mem.get("marks",{}),kept=mem.get("kept",{});
+const lastVisit=mem.get("visit",null);mem.set("visit",new Date().toISOString());
+const vals=(j,g)=>g==="place"?[j.area]:[].concat(j[g]||[]);
+const ago=t=>{const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?"just now":m<60?m+" min ago":m<1440?Math.floor(m/60)+" hr ago":Math.floor(m/1440)+(m<2880?" day ago":" days ago")};
+const safe=u=>/^https?:\/\//.test(u)?u:"#";
+function pool(){
+  if(view==="jobs")return data.jobs.filter(j=>marks[j.id]!=="hidden");
+  const live=Object.fromEntries(data.jobs.map(j=>[j.id,j]));
+  return Object.keys(marks).filter(i=>marks[i]===view).map(i=>live[i]||(kept[i]&&{...kept[i],closed:true})).filter(Boolean);
+}
+const match=(j,skip)=>GROUPS.every(([g])=>g===skip||!(picked[g]||[]).length||vals(j,g).some(v=>picked[g].includes(v)))&&(j.title+" "+j.company).toLowerCase().includes($("#q").value.trim().toLowerCase());
+function line(l){const i=LEVELS.indexOf(l);if(i<0)return"";const x=2+i*16;return`<svg viewBox="0 0 100 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7H98" stroke="var(--line)" vector-effect="non-scaling-stroke"/><path d="M2 7H${x}" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M${x} 1V13" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`}
+function row(j){
+  const m=marks[j.id],isNew=lastVisit&&j.first_seen>lastVisit&&!j.closed;
+  const t=(c,a)=>a.filter(Boolean).map(v=>`<li class="${c}">${esc(v)}</li>`).join("");
+  const b=(k,on,off)=>`<button class="link" data-id="${esc(j.id)}" data-mark="${k}" aria-label="${m===k?on:off}: ${esc(j.title)}">${m===k?on:off}</button>`;
+  return`<li class="job"><div><h3><a href="${esc(safe(j.url))}" target="_blank" rel="noopener">${esc(j.title)}</a>${isNew?'<span class="new">New</span>':""}</h3>
+  <p class="meta">${esc(j.company)}, <span class="soft">${esc(j.location)}. ${j.closed?"No longer in the feed, may be closed.":"Posted "+ago(j.posted||j.first_seen)+"."}</span></p></div>
+  <div class="lvl">${esc(j.level)}${j.level_inferred?' <span class="soft">(estimated)</span>':""}${line(j.level)}</div>
+  <div><ul class="tags">${t("t",[j.track])}${t("",[j.mode,j.pay,...j.industry])}${t("f",j.background)}${t("r",j.requirements)}</ul>
+  <div class="acts">${b("saved","Unsave","Save")}${b("applied","Not applied","Mark applied")}${b("hidden","Unhide","Hide")}</div></div></li>`}
+function draw(){
+  document.querySelectorAll("nav button").forEach(b=>{const v=b.dataset.view;b.setAttribute("aria-pressed",v===view);if(["saved","applied","hidden"].includes(v)){const n=Object.values(marks).filter(x=>x===v).length;b.textContent=v[0].toUpperCase()+v.slice(1)+(n?" "+n:"")}});
+  $("#jobsview").hidden=view==="paths";$("#pathsview").hidden=view!=="paths";if(view==="paths")return;
+  const all=pool();
+  $("#filters").innerHTML=GROUPS.map(([g,name,order])=>{
+    const c={};all.filter(j=>match(j,g)).forEach(j=>vals(j,g).forEach(v=>c[v]=(c[v]||0)+1));
+    const seen=new Set(all.flatMap(j=>vals(j,g)));(picked[g]||[]).forEach(v=>seen.add(v));
+    const o=order?order.filter(v=>seen.has(v)):[...seen].sort();
+    return o.length?`<fieldset><legend>${name}</legend>${o.map(v=>`<label><input type="checkbox" data-g="${g}" value="${esc(v)}" ${(picked[g]||[]).includes(v)?"checked":""}>${esc(HELP[v]||v)}<span class="n">${c[v]||0}</span></label>`).join("")}</fieldset>`:""}).join("");
+  const when=j=>new Date(j.posted||j.first_seen||0),jobs=all.filter(j=>match(j)).sort($("#sort").value==="new"?(a,b)=>when(b)-when(a):(a,b)=>b.score-a.score||when(b)-when(a));
+  $("#list").innerHTML=jobs.map(row).join("");
+  $("#count").textContent=jobs.length+(jobs.length===1?" job":" jobs");
+  const filtered=$("#q").value||Object.values(picked).some(a=>a.length);$("#clear").hidden=!filtered;
+  $("#empty").hidden=!!jobs.length;
+  $("#empty").textContent=filtered?"No jobs match these filters. Clear one or more to see others.":view!=="jobs"?`Nothing here yet. Use the buttons under a job to add it to ${view}.`:!data.updated?"No jobs collected yet. The first list appears after the hourly update runs once.":"No matching jobs are open right now. The next update runs within the hour.";
+}
+function status(){
+  const s=$("#status");if(window.SAMPLE){s.textContent="Preview with made-up jobs. The live version fills with real posts and updates hourly.";s.className="warn";return}
+  if(!data.updated){s.textContent="Waiting for the first update.";return}
+  const old=Date.now()-new Date(data.updated)>3*36e5,f=data.sources_failed.length;
+  s.className=old?"warn":"soft";s.textContent=`Updated ${ago(data.updated)}.`+(old?" Hourly updates may have stopped. Check the Actions tab on GitHub.":"")+(f?` ${f} source${f>1?"s":""} could not be reached.`:"")+(data.adzuna_on?"":" Adzuna is not connected, so fewer jobs are shown.");
+  $("#az").hidden=!data.adzuna_on;
+}
+async function load(){
+  if(window.SAMPLE)data=window.SAMPLE;else try{const r=await fetch("data/jobs.json?t="+Date.now());if(!r.ok)throw 0;data=await r.json()}catch{if(!data.updated){$("#status").textContent="The job list could not be loaded. Reload the page to try again.";$("#status").className="warn";return}}
+  status();draw();
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.view){view=b.dataset.view;draw()}
+  else if(b.dataset.mark){const{id,mark}=b.dataset;if(marks[id]===mark){delete marks[id];delete kept[id]}else{marks[id]=mark;kept[id]=data.jobs.find(j=>j.id===id)||kept[id]}mem.set("marks",marks);mem.set("kept",kept);draw()}
+  else if(b.id==="clear"){picked={};$("#q").value="";draw()}
+  else if(b.id==="more"){const o=$("#filters").classList.toggle("open");b.textContent=o?"Hide filters":"Show filters";b.setAttribute("aria-expanded",o)}
+});
+$("#filters").addEventListener("change",e=>{const{g}=e.target.dataset,v=e.target.value;picked[g]=(picked[g]||[]).filter(x=>x!==v);if(e.target.checked)picked[g].push(v);draw();[...document.querySelectorAll("#filters input")].find(i=>i.dataset.g===g&&i.value===v)?.focus()});
+$("#q").addEventListener("input",draw);$("#sort").addEventListener("change",draw);
+load();setInterval(load,6e5);
+</script>
+</body>
+</html>

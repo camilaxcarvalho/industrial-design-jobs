@@ -1,0 +1,36 @@
+{
+  "greenhouse": {
+    "sharkninjaoperatingllc": "SharkNinja",
+    "ideo": "IDEO",
+    "quip": "quip",
+    "incommonwith": "In Common With",
+    "apparatus": "Apparatus Studio",
+    "rebuildmanufacturing": "Re:Build Manufacturing",
+    "tenberke": "TenBerke"
+  },
+  "lever": {
+    "myvessel": "Vessel"
+  },
+  "ashby": {},
+  "nyc_city_jobs": ["design", "planner", "innovation", "research", "accessibility", "public space"],
+  "adzuna": {
+    "calls_per_run": 3,
+    "searches": [
+      {"what_phrase": "industrial designer", "where": "New York"},
+      {"what_phrase": "industrial designer", "what_and": "remote"},
+      {"what_phrase": "industrial design intern", "where": "New York"},
+      {"what_phrase": "industrial design", "where": "New York"},
+      {"what_phrase": "design researcher", "where": "New York"},
+      {"what_phrase": "design researcher", "what_and": "remote"},
+      {"what_phrase": "human factors", "where": "New York"},
+      {"what_phrase": "human factors", "what_and": "remote"},
+      {"what_phrase": "design strategist", "where": "New York"},
+      {"what_phrase": "furniture designer", "where": "New York"},
+      {"what_phrase": "packaging designer", "where": "New York"},
+      {"what_phrase": "product development", "what_and": "consumer products design", "where": "New York"},
+      {"what_phrase": "service designer", "where": "New York"},
+      {"what_phrase": "design apprentice", "where": "New York"},
+      {"what_phrase": "industrial design", "what_and": "remote"}
+    ]
+  }
+}

@@ -1,1 +1,181 @@
-{"updated": null, "sources_ok": 0, "sources_failed": [], "adzuna_on": false, "adzuna_cursor": 0, "jobs": []}
+{
+ "updated": "2026-12-28T23:09:47.412954+00:00",
+ "sources_ok": 13,
+ "sources_failed": [
+  "greenhouse:quip"
+ ],
+ "adzuna_on": false,
+ "adzuna_cursor": 0,
+ "jobs": [
+  {
+   "id": "nyc-808430",
+   "title": "Transportation Planner",
+   "company": "Department Of City Planning",
+   "location": "New York, NY",
+   "url": "https://cityjobs.nyc.gov/jobs?q=808430",
+   "posted": "2026-11-06T00:00:00+00:00",
+   "track": "Way in",
+   "level": "Level not stated",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Mobility",
+    "Public space"
+   ],
+   "background": [
+    "User research",
+    "City planning",
+    "Economics"
+   ],
+   "requirements": [],
+   "pay": "$75,777 to $87,144 a year",
+   "partial": false,
+   "score": 52,
+   "source": "nyc:planner",
+   "first_seen": "2026-12-28T23:09:47.412954+00:00",
+   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+  },
+  {
+   "id": "nyc-806616",
+   "title": "Cycling Messaging & Promotion Coordinator, Cycling & Micromobility",
+   "company": "Department Of Transportation",
+   "location": "New York, NY",
+   "url": "https://cityjobs.nyc.gov/jobs?q=806616",
+   "posted": "2026-11-13T00:00:00+00:00",
+   "track": "Way in",
+   "level": "Junior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Mobility",
+    "Public space"
+   ],
+   "background": [
+    "City planning",
+    "Economics"
+   ],
+   "requirements": [],
+   "pay": "$75,777 to $111,552 a year",
+   "partial": false,
+   "score": 48,
+   "source": "nyc:planner",
+   "first_seen": "2026-12-28T23:09:47.412954+00:00",
+   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+  },
+  {
+   "id": "nyc-806606",
+   "title": "Strategic Network Planning Coordinator, Cycling & Micromobility",
+   "company": "Department Of Transportation",
+   "location": "New York, NY",
+   "url": "https://cityjobs.nyc.gov/jobs?q=806606",
+   "posted": "2026-10-26T00:00:00+00:00",
+   "track": "Way in",
+   "level": "Junior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Mobility",
+    "Public space"
+   ],
+   "background": [
+    "City planning",
+    "Economics"
+   ],
+   "requirements": [],
+   "pay": "$75,777 to $111,552 a year",
+   "partial": false,
+   "score": 48,
+   "source": "nyc:planner",
+   "first_seen": "2026-12-28T23:09:47.412954+00:00",
+   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+  },
+  {
+   "id": "nyc-812376",
+   "title": "Deputy Director, Traffic Analysis, Cycling & Micromobility Unit",
+   "company": "Department Of Transportation",
+   "location": "New York, NY",
+   "url": "https://cityjobs.nyc.gov/jobs?q=812376",
+   "posted": "2026-12-03T00:00:00+00:00",
+   "track": "Way in",
+   "level": "Director",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Mobility",
+    "Public space"
+   ],
+   "background": [
+    "City planning",
+    "Economics"
+   ],
+   "requirements": [],
+   "pay": "$90,619 to $137,367 a year",
+   "partial": false,
+   "score": 44,
+   "source": "nyc:planner",
+   "first_seen": "2026-12-28T23:09:47.412954+00:00",
+   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+  },
+  {
+   "id": "nyc-806833",
+   "title": "Design Engineer",
+   "company": "Department Of Transportation",
+   "location": "New York, NY",
+   "url": "https://cityjobs.nyc.gov/jobs?q=806833",
+   "posted": "2026-10-28T00:00:00+00:00",
+   "track": "Way in",
+   "level": "Level not stated",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Mobility",
+    "Furniture and lighting"
+   ],
+   "background": [
+    "City planning",
+    "Economics"
+   ],
+   "requirements": [
+    "CAD skills"
+   ],
+   "pay": "$66,330 to $99,528 a year",
+   "partial": false,
+   "score": 44,
+   "source": "nyc:planner",
+   "first_seen": "2026-12-28T23:09:47.412954+00:00",
+   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+  },
+  {
+   "id": "gh-apparatus-5343171004",
+   "title": "Studio Coordinator",
+   "company": "Apparatus Studio",
+   "location": "NEW YORK STUDIO",
+   "url": "https://job-boards.greenhouse.io/apparatus/jobs/5343171004",
+   "posted": "2024-10-02T20:36:16+00:00",
+   "track": "Way in",
+   "level": "Junior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "In person",
+   "industry": [
+    "Furniture and lighting",
+    "Home and appliances"
+   ],
+   "background": [
+    "Coaching"
+   ],
+   "requirements": [],
+   "pay": null,
+   "partial": false,
+   "score": 40,
+   "source": "greenhouse:apparatus",
+   "first_seen": "2026-12-28T23:09:47.412954+00:00",
+   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+  }
+ ]
+}

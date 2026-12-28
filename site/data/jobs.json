@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T23:09:47.412954+00:00",
- "sources_ok": 13,
+ "updated": "2026-12-28T23:21:40.543884+00:00",
+ "sources_ok": 16,
  "sources_failed": [
   "greenhouse:quip"
  ],
- "adzuna_on": false,
- "adzuna_cursor": 0,
+ "adzuna_on": true,
+ "adzuna_cursor": 3,
  "jobs": [
   {
    "id": "nyc-808430",
@@ -34,7 +34,7 @@
    "score": 52,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
   },
   {
    "id": "nyc-806616",
@@ -62,7 +62,29 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+  },
+  {
+   "id": "az-5996999939",
+   "title": "Industrial Design Intern",
+   "company": "Barrows",
+   "location": "New York City, New York",
+   "url": "https://www.adzuna.com/details/5996999939?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-10T00:41:11+00:00",
+   "track": "Core industrial design",
+   "level": "Internship",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [],
+   "requirements": [],
+   "pay": "$52,000 a year",
+   "partial": true,
+   "score": 48,
+   "source": "adzuna:0",
+   "first_seen": "2026-12-28T23:21:40.543884+00:00",
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
   },
   {
    "id": "nyc-806606",
@@ -90,7 +112,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
   },
   {
    "id": "nyc-812376",
@@ -118,7 +140,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
   },
   {
    "id": "nyc-806833",
@@ -148,7 +170,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
   },
   {
    "id": "gh-apparatus-5343171004",
@@ -175,7 +197,77 @@
    "score": 40,
    "source": "greenhouse:apparatus",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:09:47.412954+00:00"
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+  },
+  {
+   "id": "az-6011089908",
+   "title": "Experiential Design Intern",
+   "company": "Wpromote X Giant Spoon",
+   "location": "New York City, New York",
+   "url": "https://www.adzuna.com/details/6011089908?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-19T06:43:26+00:00",
+   "track": "Way in",
+   "level": "Internship",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [],
+   "requirements": [],
+   "pay": "$41,600 to $52,000 a year",
+   "partial": true,
+   "score": 32,
+   "source": "adzuna:0",
+   "first_seen": "2026-12-28T23:21:40.543884+00:00",
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+  },
+  {
+   "id": "az-6006430823",
+   "title": "Internship, Rapid Prototyping",
+   "company": "Tiffany & Co.",
+   "location": "Grand Central, Manhattan",
+   "url": "https://www.adzuna.com/details/6006430823?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-16T08:20:00+00:00",
+   "track": "Way in",
+   "level": "Internship",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "In person",
+   "industry": [],
+   "background": [],
+   "requirements": [
+    "CAD skills"
+   ],
+   "pay": null,
+   "partial": true,
+   "score": 32,
+   "source": "adzuna:0",
+   "first_seen": "2026-12-28T23:21:40.543884+00:00",
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+  },
+  {
+   "id": "az-5997768627",
+   "title": "Studio Fabrication Associate (Full-Time)",
+   "company": "Pelle",
+   "location": "Sunset Park, Brooklyn",
+   "url": "https://www.adzuna.com/details/5997768627?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-10T07:24:12+00:00",
+   "track": "Way in",
+   "level": "Junior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "In person",
+   "industry": [
+    "Furniture and lighting"
+   ],
+   "background": [],
+   "requirements": [],
+   "pay": "$58,240 to $70,720 a year",
+   "partial": true,
+   "score": 32,
+   "source": "adzuna:0",
+   "first_seen": "2026-12-28T23:21:40.543884+00:00",
+   "last_seen": "2026-12-28T23:21:40.543884+00:00"
   }
  ]
 }

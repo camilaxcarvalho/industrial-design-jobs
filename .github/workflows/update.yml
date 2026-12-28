@@ -1,0 +1,42 @@
+name: Update jobs
+on:
+  schedule:
+    - cron: "17 * * * *"   # hourly, off the top of the hour because that is when GitHub is busiest
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: update-jobs
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover tests
+      - run: python collect.py
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+      - name: Save the job list
+        run: |
+          git config user.name "job-updater"
+          git config user.email "job-updater@users.noreply.github.com"
+          git add site/data/jobs.json
+          git diff --cached --quiet || (git commit -m "Update jobs" && git pull --rebase && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

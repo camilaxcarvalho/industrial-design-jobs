@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T13:34:14.466350+00:00",
+ "updated": "2026-12-29T21:14:36.460407+00:00",
  "sources_ok": 16,
  "sources_failed": [
   "greenhouse:quip"
  ],
  "adzuna_on": true,
- "adzuna_cursor": 9,
+ "adzuna_cursor": 12,
  "jobs": [
   {
    "id": "nyc-808430",
@@ -34,7 +34,7 @@
    "score": 52,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T13:34:14.466350+00:00"
+   "last_seen": "2026-12-29T21:14:36.460407+00:00"
   },
   {
    "id": "az-5999783269",
@@ -139,7 +139,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T13:34:14.466350+00:00"
+   "last_seen": "2026-12-29T21:14:36.460407+00:00"
   },
   {
    "id": "az-5996999939",
@@ -162,34 +162,6 @@
    "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
    "last_seen": "2026-12-29T04:39:33.067196+00:00"
-  },
-  {
-   "id": "nyc-806606",
-   "title": "Strategic Network Planning Coordinator, Cycling & Micromobility",
-   "company": "Department Of Transportation",
-   "location": "New York, NY",
-   "url": "https://cityjobs.nyc.gov/jobs?q=806606",
-   "posted": "2026-10-26T00:00:00+00:00",
-   "track": "Way in",
-   "level": "Junior",
-   "level_inferred": false,
-   "area": "NYC area",
-   "mode": "Work mode not stated",
-   "industry": [
-    "Mobility",
-    "Public space"
-   ],
-   "background": [
-    "City planning",
-    "Economics"
-   ],
-   "requirements": [],
-   "pay": "$75,777 to $111,552 a year",
-   "partial": false,
-   "score": 48,
-   "source": "nyc:planner",
-   "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "nyc-812376",
@@ -217,37 +189,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T13:34:14.466350+00:00"
-  },
-  {
-   "id": "nyc-806833",
-   "title": "Design Engineer",
-   "company": "Department Of Transportation",
-   "location": "New York, NY",
-   "url": "https://cityjobs.nyc.gov/jobs?q=806833",
-   "posted": "2026-10-28T00:00:00+00:00",
-   "track": "Way in",
-   "level": "Level not stated",
-   "level_inferred": false,
-   "area": "NYC area",
-   "mode": "Work mode not stated",
-   "industry": [
-    "Mobility",
-    "Furniture and lighting"
-   ],
-   "background": [
-    "City planning",
-    "Economics"
-   ],
-   "requirements": [
-    "CAD skills"
-   ],
-   "pay": "$66,330 to $99,528 a year",
-   "partial": false,
-   "score": 44,
-   "source": "nyc:planner",
-   "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T13:34:14.466350+00:00"
+   "last_seen": "2026-12-29T21:14:36.460407+00:00"
   },
   {
    "id": "az-6002058238",
@@ -270,6 +212,30 @@
    "source": "adzuna:3",
    "first_seen": "2026-12-29T04:39:33.067196+00:00",
    "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-6024130716",
+   "title": "Senior Packaging Designer",
+   "company": "MillenniumSoft Inc",
+   "location": "Wall Street, Manhattan",
+   "url": "https://www.adzuna.com/details/6024130716?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-28T23:11:36+00:00",
+   "track": "Core industrial design",
+   "level": "Senior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Packaging"
+   ],
+   "background": [],
+   "requirements": [],
+   "pay": "$129,105 a year",
+   "partial": true,
+   "score": 44,
+   "source": "adzuna:10",
+   "first_seen": "2026-12-29T21:14:36.460407+00:00",
+   "last_seen": "2026-12-29T21:14:36.460407+00:00"
   },
   {
    "id": "az-6009838571",
@@ -320,7 +286,7 @@
    "score": 40,
    "source": "greenhouse:apparatus",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T13:34:14.466350+00:00"
+   "last_seen": "2026-12-29T21:14:36.460407+00:00"
   },
   {
    "id": "az-6012292003",
@@ -435,6 +401,28 @@
    "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
    "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-6019514988",
+   "title": "Product Development, Bath",
+   "company": "Town & Country Living",
+   "location": "Gramercy Park and Murray Hill, Manhattan",
+   "url": "https://www.adzuna.com/details/6019514988?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-24T01:47:56+00:00",
+   "track": "Way in",
+   "level": "Level not stated",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [],
+   "requirements": [],
+   "pay": "$90,000 to $130,000 a year",
+   "partial": true,
+   "score": 28,
+   "source": "adzuna:11",
+   "first_seen": "2026-12-29T21:14:36.460407+00:00",
+   "last_seen": "2026-12-29T21:14:36.460407+00:00"
   },
   {
    "id": "az-6011208653",

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T23:21:40.543884+00:00",
+ "updated": "2026-12-29T04:39:33.067196+00:00",
  "sources_ok": 16,
  "sources_failed": [
   "greenhouse:quip"
  ],
  "adzuna_on": true,
- "adzuna_cursor": 3,
+ "adzuna_cursor": 6,
  "jobs": [
   {
    "id": "nyc-808430",
@@ -34,7 +34,57 @@
    "score": 52,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-5999783269",
+   "title": "(USA) Senior, Design Researcher",
+   "company": "Walmart",
+   "location": "Hoboken, Hudson County",
+   "url": "https://www.adzuna.com/details/5999783269?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-11T08:31:03+00:00",
+   "track": "Adjacent",
+   "level": "Senior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [
+    "User research",
+    "Product management"
+   ],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 50,
+   "source": "adzuna:4",
+   "first_seen": "2026-12-29T04:39:33.067196+00:00",
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-6016470060",
+   "title": "UX Researcher III",
+   "company": "Akidev Corporation",
+   "location": "Grand Central, Manhattan",
+   "url": "https://www.adzuna.com/land/ad/6016470060?se=NJcJ40ED8hGZYdK6z4Ms1g&utm_medium=api&utm_source=386c4b9f&v=2543D1A0BC9ED596C1A4C4BAD1BC1068E1D2A4D1",
+   "posted": "2026-12-21T20:41:28+00:00",
+   "track": "Adjacent",
+   "level": "Senior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "In person",
+   "industry": [],
+   "background": [
+    "User research",
+    "Product management"
+   ],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 50,
+   "source": "adzuna:4",
+   "first_seen": "2026-12-29T04:39:33.067196+00:00",
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "nyc-806616",
@@ -62,7 +112,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "az-5996999939",
@@ -82,9 +132,9 @@
    "pay": "$52,000 a year",
    "partial": true,
    "score": 48,
-   "source": "adzuna:0",
+   "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "nyc-806606",
@@ -112,7 +162,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "nyc-812376",
@@ -140,7 +190,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "nyc-806833",
@@ -170,7 +220,29 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-6002058238",
+   "title": "Senior Industrial Designer - Beauty, Cosmetics & Retail Environments",
+   "company": "Ovation In-Store",
+   "location": "Maspeth, Queens",
+   "url": "https://www.adzuna.com/land/ad/6002058238?se=3nwW4kED8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=386c4b9f&v=CC7A10F4816DE63F9CE73480C810879C16F29DA2",
+   "posted": "2026-12-12T23:04:26+00:00",
+   "track": "Core industrial design",
+   "level": "Senior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 44,
+   "source": "adzuna:3",
+   "first_seen": "2026-12-29T04:39:33.067196+00:00",
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "gh-apparatus-5343171004",
@@ -197,7 +269,51 @@
    "score": 40,
    "source": "greenhouse:apparatus",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-6012292003",
+   "title": "Director, Design Strategy",
+   "company": "American Express",
+   "location": "New York City, New York",
+   "url": "https://www.adzuna.com/details/6012292003?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-20T06:40:35+00:00",
+   "track": "Adjacent",
+   "level": "Director",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 34,
+   "source": "adzuna:4",
+   "first_seen": "2026-12-29T04:39:33.067196+00:00",
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-6009708811",
+   "title": "Senior Service Designer",
+   "company": "American Express",
+   "location": "Grand Central, Manhattan",
+   "url": "https://www.adzuna.com/details/6009708811?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-18T08:19:31+00:00",
+   "track": "Adjacent",
+   "level": "Senior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 34,
+   "source": "adzuna:4",
+   "first_seen": "2026-12-29T04:39:33.067196+00:00",
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "az-6011089908",
@@ -217,9 +333,9 @@
    "pay": "$41,600 to $52,000 a year",
    "partial": true,
    "score": 32,
-   "source": "adzuna:0",
+   "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "az-6006430823",
@@ -241,9 +357,9 @@
    "pay": null,
    "partial": true,
    "score": 32,
-   "source": "adzuna:0",
+   "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   },
   {
    "id": "az-5997768627",
@@ -265,9 +381,31 @@
    "pay": "$58,240 to $70,720 a year",
    "partial": true,
    "score": 32,
-   "source": "adzuna:0",
+   "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-28T23:21:40.543884+00:00"
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-6011208653",
+   "title": "Senior Associate - Design Operations",
+   "company": "American Express",
+   "location": "Grand Central, Manhattan",
+   "url": "https://www.adzuna.com/details/6011208653?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-19T08:20:19+00:00",
+   "track": "Way in",
+   "level": "Senior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 28,
+   "source": "adzuna:4",
+   "first_seen": "2026-12-29T04:39:33.067196+00:00",
+   "last_seen": "2026-12-29T04:39:33.067196+00:00"
   }
  ]
 }

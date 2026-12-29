@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T04:39:33.067196+00:00",
+ "updated": "2026-12-29T13:34:14.466350+00:00",
  "sources_ok": 16,
  "sources_failed": [
   "greenhouse:quip"
  ],
  "adzuna_on": true,
- "adzuna_cursor": 6,
+ "adzuna_cursor": 9,
  "jobs": [
   {
    "id": "nyc-808430",
@@ -34,7 +34,7 @@
    "score": 52,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "az-5999783269",
@@ -60,6 +60,33 @@
    "source": "adzuna:4",
    "first_seen": "2026-12-29T04:39:33.067196+00:00",
    "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-5986904456",
+   "title": "Human Factors UX Researcher",
+   "company": "J.S. Held LLC",
+   "location": "New York City, New York",
+   "url": "https://www.adzuna.com/details/5986904456?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-02T19:30:09+00:00",
+   "track": "Adjacent",
+   "level": "Level not stated",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Health and medical"
+   ],
+   "background": [
+    "Public health",
+    "User research"
+   ],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 50,
+   "source": "adzuna:6",
+   "first_seen": "2026-12-29T13:34:14.466350+00:00",
+   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "az-6016470060",
@@ -112,7 +139,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "az-5996999939",
@@ -162,7 +189,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "nyc-812376",
@@ -190,7 +217,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "nyc-806833",
@@ -220,7 +247,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "az-6002058238",
@@ -243,6 +270,30 @@
    "source": "adzuna:3",
    "first_seen": "2026-12-29T04:39:33.067196+00:00",
    "last_seen": "2026-12-29T04:39:33.067196+00:00"
+  },
+  {
+   "id": "az-6009838571",
+   "title": "Senior Quantitative UX Researcher - Experience Research & Strategy Team",
+   "company": "Bloomberg",
+   "location": "New York City, New York",
+   "url": "https://www.adzuna.com/details/6009838571?utm_medium=api&utm_source=386c4b9f",
+   "posted": "2026-12-18T09:18:47+00:00",
+   "track": "Adjacent",
+   "level": "Senior",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [],
+   "background": [
+    "User research"
+   ],
+   "requirements": [],
+   "pay": "$210,000 to $245,000 a year",
+   "partial": true,
+   "score": 42,
+   "source": "adzuna:6",
+   "first_seen": "2026-12-29T13:34:14.466350+00:00",
+   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "gh-apparatus-5343171004",
@@ -269,7 +320,7 @@
    "score": 40,
    "source": "greenhouse:apparatus",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-29T13:34:14.466350+00:00"
   },
   {
    "id": "az-6012292003",

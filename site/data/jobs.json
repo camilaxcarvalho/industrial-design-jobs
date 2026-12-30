@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T09:22:51.767065+00:00",
+ "updated": "2026-12-30T22:32:38.221489+00:00",
  "sources_ok": 16,
  "sources_failed": [
   "greenhouse:quip"
  ],
  "adzuna_on": true,
- "adzuna_cursor": 3,
+ "adzuna_cursor": 6,
  "jobs": [
   {
    "id": "nyc-808430",
@@ -34,7 +34,7 @@
    "score": 52,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-30T09:22:51.767065+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-5999783269",
@@ -59,7 +59,7 @@
    "score": 50,
    "source": "adzuna:4",
    "first_seen": "2026-12-29T04:39:33.067196+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-5986904456",
@@ -93,7 +93,7 @@
    "title": "UX Researcher III",
    "company": "Akidev Corporation",
    "location": "Grand Central, Manhattan",
-   "url": "https://www.adzuna.com/land/ad/6016470060?se=NJcJ40ED8hGZYdK6z4Ms1g&utm_medium=api&utm_source=386c4b9f&v=2543D1A0BC9ED596C1A4C4BAD1BC1068E1D2A4D1",
+   "url": "https://www.adzuna.com/land/ad/6016470060?se=rFGg9aAE8hGRdehcR2n-aA&utm_medium=api&utm_source=386c4b9f&v=2543D1A0BC9ED596C1A4C4BAD1BC1068E1D2A4D1",
    "posted": "2026-12-21T20:41:28+00:00",
    "track": "Adjacent",
    "level": "Senior",
@@ -111,7 +111,7 @@
    "score": 50,
    "source": "adzuna:4",
    "first_seen": "2026-12-29T04:39:33.067196+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "nyc-806616",
@@ -139,7 +139,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-30T09:22:51.767065+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-5996999939",
@@ -159,9 +159,9 @@
    "pay": "$52,000 a year",
    "partial": true,
    "score": 48,
-   "source": "adzuna:0",
+   "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-30T09:22:51.767065+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "nyc-812376",
@@ -189,7 +189,31 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-30T09:22:51.767065+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
+  },
+  {
+   "id": "az-6025820967",
+   "title": "FURNITURE & LIGHTING DESIGNER (INTERMEDIATE)",
+   "company": "AvroKO",
+   "location": "New York City, New York",
+   "url": "https://www.adzuna.com/land/ad/6025820967?se=VqDz9KAE8hGRdehcR2n-aA&utm_medium=api&utm_source=386c4b9f&v=AEE2DDF2CAD65CF370231DBE1CFD6CB3CC9DF534",
+   "posted": "2026-12-30T12:25:35+00:00",
+   "track": "Core industrial design",
+   "level": "Level not stated",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Furniture and lighting"
+   ],
+   "background": [],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 44,
+   "source": "adzuna:3",
+   "first_seen": "2026-12-30T22:32:38.221489+00:00",
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-6002058238",
@@ -286,7 +310,7 @@
    "score": 40,
    "source": "greenhouse:apparatus",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-30T09:22:51.767065+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-6012292003",
@@ -308,7 +332,7 @@
    "score": 34,
    "source": "adzuna:4",
    "first_seen": "2026-12-29T04:39:33.067196+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-6009708811",
@@ -330,7 +354,7 @@
    "score": 34,
    "source": "adzuna:4",
    "first_seen": "2026-12-29T04:39:33.067196+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-6011089908",
@@ -350,9 +374,9 @@
    "pay": "$41,600 to $52,000 a year",
    "partial": true,
    "score": 32,
-   "source": "adzuna:0",
+   "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-30T09:22:51.767065+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-6006430823",
@@ -374,9 +398,9 @@
    "pay": null,
    "partial": true,
    "score": 32,
-   "source": "adzuna:0",
+   "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-30T09:22:51.767065+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-5997768627",
@@ -398,9 +422,9 @@
    "pay": "$58,240 to $70,720 a year",
    "partial": true,
    "score": 32,
-   "source": "adzuna:0",
+   "source": "adzuna:3",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-30T09:22:51.767065+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   },
   {
    "id": "az-6019514988",
@@ -444,7 +468,7 @@
    "score": 28,
    "source": "adzuna:4",
    "first_seen": "2026-12-29T04:39:33.067196+00:00",
-   "last_seen": "2026-12-29T04:39:33.067196+00:00"
+   "last_seen": "2026-12-30T22:32:38.221489+00:00"
   }
  ]
 }

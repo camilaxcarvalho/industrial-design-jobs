@@ -1,12 +1,39 @@
 {
- "updated": "2026-12-31T15:19:39.152235+00:00",
+ "updated": "2026-12-31T21:52:40.685779+00:00",
  "sources_ok": 16,
  "sources_failed": [
   "greenhouse:quip"
  ],
  "adzuna_on": true,
- "adzuna_cursor": 0,
+ "adzuna_cursor": 3,
  "jobs": [
+  {
+   "id": "az-6026599855",
+   "title": "Lighting Design , Mechanical Design Engineer - Decorative Lighting",
+   "company": "HB Lighting",
+   "location": "New York City, New York",
+   "url": "https://www.adzuna.com/land/ad/6026599855?se=1i-uiWQF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=386c4b9f&v=24CC76CFBBE719ECE18E90F9BA20625916830706",
+   "posted": "2026-12-31T10:36:15+00:00",
+   "track": "Core industrial design",
+   "level": "Level not stated",
+   "level_inferred": false,
+   "area": "NYC area",
+   "mode": "Work mode not stated",
+   "industry": [
+    "Public space",
+    "Furniture and lighting"
+   ],
+   "background": [
+    "City planning"
+   ],
+   "requirements": [],
+   "pay": null,
+   "partial": true,
+   "score": 52,
+   "source": "adzuna:0",
+   "first_seen": "2026-12-31T21:52:40.685779+00:00",
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
+  },
   {
    "id": "nyc-808430",
    "title": "Transportation Planner",
@@ -34,7 +61,7 @@
    "score": 52,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-31T15:19:39.152235+00:00"
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
   },
   {
    "id": "az-5999783269",
@@ -139,7 +166,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-31T15:19:39.152235+00:00"
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
   },
   {
    "id": "az-5996999939",
@@ -159,9 +186,9 @@
    "pay": "$52,000 a year",
    "partial": true,
    "score": 48,
-   "source": "adzuna:3",
+   "source": "adzuna:0",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-30T22:32:38.221489+00:00"
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
   },
   {
    "id": "nyc-812376",
@@ -189,7 +216,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-31T15:19:39.152235+00:00"
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
   },
   {
    "id": "az-6025820967",
@@ -310,7 +337,7 @@
    "score": 40,
    "source": "greenhouse:apparatus",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2026-12-31T15:19:39.152235+00:00"
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
   },
   {
    "id": "az-6012292003",
@@ -374,9 +401,9 @@
    "pay": "$41,600 to $52,000 a year",
    "partial": true,
    "score": 32,
-   "source": "adzuna:3",
+   "source": "adzuna:0",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-30T22:32:38.221489+00:00"
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
   },
   {
    "id": "az-6006430823",
@@ -398,9 +425,9 @@
    "pay": null,
    "partial": true,
    "score": 32,
-   "source": "adzuna:3",
+   "source": "adzuna:0",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-30T22:32:38.221489+00:00"
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
   },
   {
    "id": "az-5997768627",
@@ -422,9 +449,9 @@
    "pay": "$58,240 to $70,720 a year",
    "partial": true,
    "score": 32,
-   "source": "adzuna:3",
+   "source": "adzuna:0",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2026-12-30T22:32:38.221489+00:00"
+   "last_seen": "2026-12-31T21:52:40.685779+00:00"
   },
   {
    "id": "az-6019514988",

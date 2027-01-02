@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T00:45:15.319128+00:00",
+ "updated": "2027-01-02T07:46:24.771306+00:00",
  "sources_ok": 16,
  "sources_failed": [
   "greenhouse:quip"
  ],
  "adzuna_on": true,
- "adzuna_cursor": 0,
+ "adzuna_cursor": 3,
  "jobs": [
   {
    "id": "az-6026599855",
@@ -61,7 +61,7 @@
    "score": 52,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2027-01-02T00:45:15.319128+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "az-5999783269",
@@ -166,7 +166,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2027-01-02T00:45:15.319128+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "az-5996999939",
@@ -186,9 +186,9 @@
    "pay": "$52,000 a year",
    "partial": true,
    "score": 48,
-   "source": "adzuna:3",
+   "source": "adzuna:0",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2027-01-01T02:45:04.201312+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "nyc-812376",
@@ -216,7 +216,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2027-01-02T00:45:15.319128+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "az-6025820967",
@@ -291,7 +291,7 @@
    "score": 40,
    "source": "greenhouse:apparatus",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2027-01-02T00:45:15.319128+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "az-6012292003",
@@ -320,7 +320,7 @@
    "title": "Senior Design Strategist",
    "company": "Microsoft",
    "location": "Grand Central, Manhattan",
-   "url": "https://www.adzuna.com/land/ad/5999891821?se=6HG6r9MF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=386c4b9f&v=B91C24A5DE6C1E9BE23170B9D9469D9B06D6C654",
+   "url": "https://www.adzuna.com/land/ad/5999891821?se=AiYJqYAG8hGgq_bYTR95VQ&utm_medium=api&utm_source=386c4b9f&v=B91C24A5DE6C1E9BE23170B9D9469D9B06D6C654",
    "posted": "2026-12-11T11:12:30+00:00",
    "track": "Adjacent",
    "level": "Senior",
@@ -333,9 +333,9 @@
    "pay": null,
    "partial": true,
    "score": 34,
-   "source": "adzuna:8",
+   "source": "adzuna:0",
    "first_seen": "2027-01-01T11:08:12.013210+00:00",
-   "last_seen": "2027-01-01T11:08:12.013210+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "az-6009708811",
@@ -377,16 +377,16 @@
    "pay": "$41,600 to $52,000 a year",
    "partial": true,
    "score": 32,
-   "source": "adzuna:3",
+   "source": "adzuna:0",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2027-01-01T02:45:04.201312+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "az-6006430823",
    "title": "Internship, Rapid Prototyping",
    "company": "Tiffany & Co.",
    "location": "Grand Central, Manhattan",
-   "url": "https://www.adzuna.com/details/6006430823?utm_medium=api&utm_source=386c4b9f",
+   "url": "https://www.adzuna.com/land/ad/6006430823?se=AiYJqYAG8hGgq_bYTR95VQ&utm_medium=api&utm_source=386c4b9f&v=21FB7FD0F1BE47BA636F52B13207C31967F91222",
    "posted": "2026-12-16T08:20:00+00:00",
    "track": "Way in",
    "level": "Internship",
@@ -401,9 +401,9 @@
    "pay": null,
    "partial": true,
    "score": 32,
-   "source": "adzuna:3",
+   "source": "adzuna:0",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2027-01-01T02:45:04.201312+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "az-5997768627",
@@ -425,9 +425,9 @@
    "pay": "$58,240 to $70,720 a year",
    "partial": true,
    "score": 32,
-   "source": "adzuna:3",
+   "source": "adzuna:0",
    "first_seen": "2026-12-28T23:21:40.543884+00:00",
-   "last_seen": "2027-01-01T02:45:04.201312+00:00"
+   "last_seen": "2027-01-02T07:46:24.771306+00:00"
   },
   {
    "id": "az-6019514988",

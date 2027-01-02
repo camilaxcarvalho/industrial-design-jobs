@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T18:52:52.863549+00:00",
+ "updated": "2027-01-02T00:45:15.319128+00:00",
  "sources_ok": 16,
  "sources_failed": [
   "greenhouse:quip"
  ],
  "adzuna_on": true,
- "adzuna_cursor": 12,
+ "adzuna_cursor": 0,
  "jobs": [
   {
    "id": "az-6026599855",
@@ -61,7 +61,7 @@
    "score": 52,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2027-01-01T18:52:52.863549+00:00"
+   "last_seen": "2027-01-02T00:45:15.319128+00:00"
   },
   {
    "id": "az-5999783269",
@@ -166,7 +166,7 @@
    "score": 48,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2027-01-01T18:52:52.863549+00:00"
+   "last_seen": "2027-01-02T00:45:15.319128+00:00"
   },
   {
    "id": "az-5996999939",
@@ -216,7 +216,7 @@
    "score": 44,
    "source": "nyc:planner",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2027-01-01T18:52:52.863549+00:00"
+   "last_seen": "2027-01-02T00:45:15.319128+00:00"
   },
   {
    "id": "az-6025820967",
@@ -241,30 +241,6 @@
    "source": "adzuna:3",
    "first_seen": "2026-12-30T22:32:38.221489+00:00",
    "last_seen": "2026-12-30T22:32:38.221489+00:00"
-  },
-  {
-   "id": "az-6024130716",
-   "title": "Senior Packaging Designer",
-   "company": "MillenniumSoft Inc",
-   "location": "Wall Street, Manhattan",
-   "url": "https://www.adzuna.com/details/6024130716?utm_medium=api&utm_source=386c4b9f",
-   "posted": "2026-12-28T23:11:36+00:00",
-   "track": "Core industrial design",
-   "level": "Senior",
-   "level_inferred": false,
-   "area": "NYC area",
-   "mode": "Work mode not stated",
-   "industry": [
-    "Packaging"
-   ],
-   "background": [],
-   "requirements": [],
-   "pay": "$129,105 a year",
-   "partial": true,
-   "score": 44,
-   "source": "adzuna:10",
-   "first_seen": "2026-12-29T21:14:36.460407+00:00",
-   "last_seen": "2026-12-29T21:14:36.460407+00:00"
   },
   {
    "id": "az-6009838571",
@@ -315,7 +291,7 @@
    "score": 40,
    "source": "greenhouse:apparatus",
    "first_seen": "2026-12-28T23:09:47.412954+00:00",
-   "last_seen": "2027-01-01T18:52:52.863549+00:00"
+   "last_seen": "2027-01-02T00:45:15.319128+00:00"
   },
   {
    "id": "az-6012292003",
